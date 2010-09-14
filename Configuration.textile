@@ -2,6 +2,7 @@ All basic configuration for screenFetch should be handled near the top of the fi
 
 <h3><u>distro</u></h3>
 This setting controls what ASCII logo / label and text color scheme is displayed in the final result. This can be set to one of the following values:  Arch Linux, Debian, Ubuntu, Crunchbang, Linux Mint, Gentoo, Fedora, BSD, None.
+NOTE: This should now be automatic. But if you do still desire to set it yourself, it can be set on the command-line by adding a "-D 'DISTRO NAME'" to your syntax.
 
 <h3><u>display</u></h3>
 This setting controls what information is displayed in the final result. Possible values are: OS, Kernel, Uptime, DE, WM, Win_theme, Theme, Icons, Font.
@@ -15,8 +16,10 @@ This is a list of supported Window Manager process names for screenFetch. This l
 <h3><u>denames</u></h3>
 This is a list of supported Desktop Environment process names for screenFetch. This list is used to scan the process list of the machine running the script and determine what Desktop Environment it is running of these. To add more DE's to screenFetch, you would have to add the process names of those DE's here. This setting does not need to be messed with.
 
-<h3><u>screenie</u> (IMPORTANT)</h3>
+<h3><u>screenie</u></h3>
 This setting controls whether screenFetch will actually take a screenshot upon execution or not. Values are as follows:  0 = No screenshot, 1 = Screenshot. By default, this is set to 0, so if you are planning to take a screenshot using screenFetch, you MUST set this to 1.
+NOTE: This no longer needs to be set by hand in the file. You can tell the script to take a screenshot on the command-line by adding a "-s" flag to your syntax.
 
 <h3><u>screenCommand</u> (optional)</h3>
 This setting can be used to specify a custom screenshot command. Just uncomment and edit. Otherwise, screenFetch will use the default command of "scrot -cd3".
+NOTE: This no longer needs to be set by hand in the file. You can tell the script to use a custom screenshot command on the command-line by adding a "-c 'COMMAND'" in your syntax.
