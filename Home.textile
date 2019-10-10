@@ -1,3 +1,5 @@
 Welcome to the screenFetch wiki!
 
-Please use the navigation links to the right to find what you are looking for.
+If you're looking to find out how to install screenfetch, look at the Installation page.
+
+For configuration of the script, please reference the Configuration page.
