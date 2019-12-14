@@ -8,6 +8,13 @@
 
 ## From distribution-specific packages
 
+### SulinOS
+
+1. Install bc : `inary it bc`
+2. Run this:
+`busybox wget -O screenfetch-dev https://git.io/vaHfR`
+`install screenfetch-dev /usr/bin/screenfetch`
+
 ### Arch Linux
 
 1. Install `screenfetch` from the official repositories or `screenfetch-git` from the AUR. That's it!
