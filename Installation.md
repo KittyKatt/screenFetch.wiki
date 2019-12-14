@@ -11,10 +11,8 @@
 ### SulinOS
 
 1. Install bc : `inary it bc`
-2. Run this:
-`busybox wget -O screenfetch-dev https://git.io/vaHfR`
-
-`install screenfetch-dev /usr/bin/screenfetch`
+2. `busybox wget -O screenfetch-dev https://git.io/vaHfR`
+3. `install screenfetch-dev /usr/bin/screenfetch`
 
 ### Arch Linux
 
