@@ -47,7 +47,7 @@ Alternative installation for systems not needing X11 support:
 2. Install screenfetch as a binary package: `pkg install screenFetch-nox11`
 3. Make sure fdescfs(5) and procfs(5) are mounted, they're required by bash(1).
 
-### Fux
+### Factory Linux
 
 1. Installation: `dnf install screenfetch`
 
