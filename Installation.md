@@ -92,8 +92,6 @@ Alternative installation for systems not needing X11 support:
 1. Install from the official repositories: `apt install screenfetch`
 2. There is also a PPA for Ubuntu located at https://launchpad.net/%7Edjcj/+archive/ubuntu/screenfetch
 
----
-
 ## From non-distribution-specific packages
 
 ### Linuxbrew
