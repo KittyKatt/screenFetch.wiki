@@ -96,13 +96,13 @@ Alternative installation for systems not needing X11 support:
 
 ### Conda-forge
 
-#### Conda/Mamba/Micromamba
+#### A. Conda/Mamba/Micromamba
 
 - [Conda](https://docs.conda.io/projects/conda/en/stable/): run `conda install -c conda-forge screenfetch` after activating the environment.
 - [Mamba](https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html): run `mamba install -c conda-forge screenfetch` after activating the environment.
 - [Micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html): run `micromamba install -c conda-forge screenfetch` after activating the environment.
 
-#### Pixi
+#### B. Pixi
 
 Run `pixi global install screenfetch` after installing [Pixi](https://prefix.dev).
 
