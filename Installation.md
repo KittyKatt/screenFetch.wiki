@@ -94,20 +94,20 @@ Alternative installation for systems not needing X11 support:
 
 ## From non-distribution-specific packages
 
-### Linuxbrew
+### Conda-forge
 
-Run `brew install screenfetch` after installing [Linuxbrew](https://docs.brew.sh/Homebrew-on-Linux).
+#### Conda/Mamba/Micromamba
 
-### Pixi
+- [Conda](https://docs.conda.io/projects/conda/en/stable/): run `conda install -c conda-forge screenfetch` after activating the environment.
+- [Mamba](https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html): run `mamba install -c conda-forge screenfetch` after activating the environment.
+- [Micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html): run `micromamba install -c conda-forge screenfetch` after activating the environment.
+
+#### Pixi
 
 Run `pixi global install screenfetch` after installing [Pixi](https://prefix.dev).
 
 Pixi install packages from conda-forge channel(a kind of package repository used in Conda ecosystem) by default but it is capable of global installation.
 
-### Conda/Mamba/Micromamba
+### Linuxbrew
 
-For [Conda](https://docs.conda.io/projects/conda/en/stable/), run `conda install -c conda-forge screenfetch` after activating the environment.
-
-For [Mamba](https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html), run `mamba install -c conda-forge screenfetch` after activating the environment.
-
-For [Micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html), run `micromamba install -c conda-forge screenfetch` after activating the environment.
+Run `brew install screenfetch` after installing [Linuxbrew](https://docs.brew.sh/Homebrew-on-Linux).
