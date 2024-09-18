@@ -102,7 +102,7 @@ Run `brew install screenfetch` after installing [Linuxbrew](https://docs.brew.sh
 
 Run `pixi global install screenfetch` after installing [Pixi](https://prefix.dev)
 
-Pixi install from conda-forge channel(a kind of package repository used in Conda ecosystem) by default but it can install packages globally.
+Pixi install packages from conda-forge channel(a kind of package repository used in Conda ecosystem) by default but it is capable of global installation.
 
 ### Conda/Mamba/Micromamba
 
