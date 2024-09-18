@@ -105,5 +105,7 @@ Run `pixi global install screenfetch` after installing [Pixi](https://prefix.dev
 ### Conda/Mamba/Micromamba
 
 For [Conda](https://docs.conda.io/projects/conda/en/stable/), run `conda install -c conda-forge screenfetch` after activating the environment.
+
 For [Mamba](https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html), run `mamba install -c conda-forge screenfetch` after activating the environment.
+
 For [Micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html), run `micromamba install -c conda-forge screenfetch` after activating the environment.
