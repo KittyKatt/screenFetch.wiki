@@ -96,11 +96,11 @@ Alternative installation for systems not needing X11 support:
 
 ### Linuxbrew
 
-Run `brew install screenfetch` after installing [Linuxbrew](https://docs.brew.sh/Homebrew-on-Linux)
+Run `brew install screenfetch` after installing [Linuxbrew](https://docs.brew.sh/Homebrew-on-Linux).
 
 ### Pixi
 
-Run `pixi global install screenfetch` after installing [Pixi](https://prefix.dev)
+Run `pixi global install screenfetch` after installing [Pixi](https://prefix.dev).
 
 Pixi install packages from conda-forge channel(a kind of package repository used in Conda ecosystem) by default but it is capable of global installation.
 
