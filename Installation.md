@@ -91,3 +91,21 @@ Alternative installation for systems not needing X11 support:
 
 1. Install from the official repositories: `apt install screenfetch`
 2. There is also a PPA for Ubuntu located at https://launchpad.net/%7Edjcj/+archive/ubuntu/screenfetch
+
+---
+
+## From non-distribution-specific packages
+
+### Linuxbrew
+
+Run `brew install screenfetch` after installing [Linuxbrew](https://docs.brew.sh/Homebrew-on-Linux)
+
+### Pixi
+
+Run `pixi global install screenfetch` after installing [Pixi](https://prefix.dev)
+
+### Conda/Mamba/Micromamba
+
+For [Conda](https://docs.conda.io/projects/conda/en/stable/), run `conda install -c conda-forge screenfetch` after activating the environment.
+For [Mamba](https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html), run `mamba install -c conda-forge screenfetch` after activating the environment.
+For [Micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html), run `micromamba install -c conda-forge screenfetch` after activating the environment.
