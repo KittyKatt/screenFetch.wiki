@@ -104,9 +104,10 @@ Alternative installation for systems not needing X11 support:
 
 #### B. Pixi
 
-Run `pixi global install screenfetch` after installing [Pixi](https://prefix.dev).
+[Pixi](https://prefix.dev) install packages from conda-forge channel(a kind of package repository used in Conda ecosystem) by default but it is capable of global installation.
 
-Pixi install packages from conda-forge channel(a kind of package repository used in Conda ecosystem) by default but it is capable of global installation.
+
+Run `pixi global install screenfetch` after installing Pixi.
 
 ### Linuxbrew
 
